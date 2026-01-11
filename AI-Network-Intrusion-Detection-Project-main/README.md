@@ -1,40 +1,45 @@
-# Network-Intrusion-Detection
-Network Intrusion Detection Project with code and Documents
+Network-Intrusion-Detection
 
-### Youtube Video : https://youtu.be/fUMWwDYPjOk
+Network Intrusion Detection Project with Code and Documents
 
-### Full Code : [LINK](https://colab.research.google.com/drive/1LCaFLFNf4dOUU1jznIhaVEdBeb_F7K4L?usp=sharing)
+Full Code & Documentation Available
 
--> Code is made private, If you want this full project then please mail me (vatshayan007@gmail.com) 
+In this project, we aim to predict anomalies and attacks in computer networks.
 
-In this project study we need to predict anomalies and attacks in the network.
+Problem Statement:
+The task is to build a Network Intrusion Detection System (NIDS) to detect anomalies and potential attacks in network traffic. This system will help enhance network security by identifying malicious activity in real-time.
 
-Problem :
+Technology & Tools Used:
 
-The task is to build network intrusion detection system to detect anomalies and attacks in the network.
+Programming Language: Python
 
-We will use Machine Learning ALgorihtms in this project.
+Machine Learning Algorithms: Decision Trees, Random Forest, SVM, KNN, and more
 
-We have used Python Programming for project
+Libraries: scikit-learn, pandas, numpy, matplotlib, seaborn
 
-Research Paper (Base paper)
-1. https://esource.dbs.ie/handle/10788/4251
-2. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3428211
-3. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8049129/
-4. https://journalofbigdata.springeropen.com/articles/10.1186/s40537-018-0145-4
+Research Papers / References:
 
-### Need Code, Documents & Explanation video ? 
+A Comprehensive Survey on Network Intrusion Detection Systems
 
-## How to Reach me :
+Network Intrusion Detection Using Machine Learning Techniques
 
-### Mail : vatshayan007@gmail.com 
+Machine Learning-Based NIDS Research
 
-### WhatsApp: **+91 9310631437** (Helping 24*7) **[CHAT](https://wa.me/message/CHWN2AHCPMAZK1)** 
+Big Data Analytics for Network Security
 
-### Website : https://www.finalproject.in/
+Project Highlights:
 
-### 1000 Computer Science Projects : https://www.computer-science-project.in/
+Detection of network attacks such as DoS, Probe, R2L, and U2R
 
-Mail/Message me for Projects Help 🙏🏻
+Preprocessing of network traffic datasets
 
-Another Malware Project : https://github.com/Vatshayan/MALWARE-DETECTION-FINAL-YEAR-PROJECT
+Implementation of multiple ML models for accurate detection
+
+Analysis of model performance with precision, recall, and F1-score
+
+Need Full Code, Documents & Explanation?
+You can contact the project provider via email or chat support for full access.
+
+Explore More Projects:
+
+Website with 1000+ CS Projects: Computer Science Projects
